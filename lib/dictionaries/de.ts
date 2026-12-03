@@ -177,7 +177,7 @@ const de: Dictionary = {
 		qid: {
 			title: "qID",
 			description:
-				"Post-Quanten-Identität. Ein Seed, aus einem Passkey oder 24 Wörtern, erzeugt jeden Schlüssel: Anmeldung, Identität, Wallets und Verschlüsselung, auf Basis der NIST-Post-Quanten-Standards. Seit November 2026 live auf bonuz ID; Version 0.7 ist im Audit.",
+				"Post-Quanten-Identität. Ein Seed, aus einem Passkey oder 24 Wörtern, erzeugt jeden Schlüssel: Anmeldung, Identität, Wallets und Verschlüsselung, auf Basis der NIST-Post-Quanten-Standards ML-KEM, ML-DSA und SLH-DSA. Seit November 2026 live auf bonuz ID; Version 0.7 ist im Audit.",
 		},
 		pqWiki: {
 			title: "postquantum.wiki",
