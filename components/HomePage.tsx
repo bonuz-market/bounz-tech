@@ -89,6 +89,7 @@ const workItems: {
 	{ key: "swapz", href: "https://swapz.bonuz.market", external: true, shot: true },
 	{ key: "pqWallet", href: "https://pq-wallet.com", external: true, shot: true },
 	{ key: "btxscan", href: "https://btxscan.io", external: true, shot: true },
+	{ key: "qid", href: "https://qid.dev", external: true, shot: true },
 	{ key: "pqWiki", href: "https://postquantum.wiki", external: true, shot: true },
 	{ key: "habibiPass", href: "https://habibipass.bonuz.xyz", external: true, shot: true },
 	{ key: "uae971", href: "https://uae971.social", external: true, shot: true },

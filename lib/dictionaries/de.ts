@@ -174,6 +174,11 @@ const de: Dictionary = {
 			description:
 				"Ein öffentlicher Block-Explorer für BTX, eine von Bitcoin abgeleitete Post-Quanten-Blockchain mit einem Proof of Work auf Basis von Matrixmultiplikation. Durchsuche Blöcke, Transaktionen und Adressen und verfolge Umlaufmenge, Difficulty und Netzwerkzustand. Neutrale Infrastruktur mit einer offenen REST-API, auf der jeder aufbauen kann.",
 		},
+		qid: {
+			title: "qID",
+			description:
+				"Post-Quanten-Identität. Ein Seed, aus einem Passkey oder 24 Wörtern, erzeugt jeden Schlüssel: Anmeldung, Identität, Wallets und Verschlüsselung, auf Basis der NIST-Post-Quanten-Standards. Seit November 2026 live auf bonuz ID; Version 0.7 ist im Audit.",
+		},
 		pqWiki: {
 			title: "postquantum.wiki",
 			description:

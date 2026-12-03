@@ -8,7 +8,7 @@ const __dirname = new URL('.', import.meta.url).pathname;
 const sites = {
   wallet: 'https://bonuz.xyz', id: 'https://bonuz.id', life: 'https://bonuz.life',
   dashboard: 'https://app.bonuz.market', events: 'https://app.bonuz.xyz', swapz: 'https://swapz.bonuz.market',
-  pqWallet: 'https://pq-wallet.com', btxscan: 'https://btxscan.io', pqWiki: 'https://postquantum.wiki',
+  pqWallet: 'https://pq-wallet.com', btxscan: 'https://btxscan.io', qid: 'https://qid.dev', pqWiki: 'https://postquantum.wiki',
   habibiPass: 'https://habibipass.bonuz.xyz', uae971: 'https://uae971.social', chess: 'https://onchainchess.com',
   kilocorn: 'https://kilocorn.com', skyShield: 'https://skyshield.bonuz.tech',
 };
