@@ -176,7 +176,7 @@ const zh: Dictionary = {
 		qid: {
 			title: "qID",
 			description:
-				"后量子身份。一个种子（来自通行密钥或24个助记词）生成所有密钥：登录、身份、钱包与加密，基于NIST后量子标准。自2026年11月起在bonuz ID上线；0.7版本正在审计中。",
+				"后量子身份。一个种子（来自通行密钥或24个助记词）生成所有密钥：登录、身份、钱包与加密，基于NIST后量子标准（ML-KEM、ML-DSA和SLH-DSA）。自2026年11月起在bonuz ID上线；0.7版本正在审计中。",
 		},
 		pqWiki: {
 			title: "postquantum.wiki",
