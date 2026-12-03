@@ -173,6 +173,11 @@ const zh: Dictionary = {
 			description:
 				"面向BTX的公开区块浏览器。BTX是一条源自比特币的后量子区块链，采用基于矩阵乘法的工作量证明。可搜索区块、交易与地址，并追踪流通量、难度和网络健康状况。中立的基础设施，并提供任何人都可以在其上构建的开放REST API。",
 		},
+		qid: {
+			title: "qID",
+			description:
+				"后量子身份。一个种子（来自通行密钥或24个助记词）生成所有密钥：登录、身份、钱包与加密，基于NIST后量子标准。自2026年11月起在bonuz ID上线；0.7版本正在审计中。",
+		},
 		pqWiki: {
 			title: "postquantum.wiki",
 			description:

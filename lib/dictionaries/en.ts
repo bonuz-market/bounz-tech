@@ -140,6 +140,11 @@ const en: Dictionary = {
 			description:
 				"A public block explorer for BTX, a post-quantum, Bitcoin-derived blockchain with a matrix-multiplication proof of work. Search blocks, transactions and addresses, and follow supply, difficulty and network health. Neutral infrastructure, with an open REST API anyone can build on.",
 		},
+		qid: {
+			title: "qID",
+			description:
+				"Post-quantum identity. One seed, from a passkey or 24 words, makes every key: sign-in, identity, wallets and encryption, on the NIST post-quantum standards. Live on bonuz ID since November 2026; version 0.7 is in audit.",
+		},
 		pqWiki: {
 			title: "postquantum.wiki",
 			description:

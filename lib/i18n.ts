@@ -80,6 +80,7 @@ export type Dictionary = {
 		life: { title: string; description: string };
 		pqWallet: { title: string; description: string };
 		btxscan: { title: string; description: string };
+		qid: { title: string; description: string };
 		pqWiki: { title: string; description: string };
 		whiteLabel: { title: string; description: string };
 		consulting: { title: string; description: string };
