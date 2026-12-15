@@ -33,7 +33,9 @@ type Particle = { x: number; y: number; vx: number; vy: number; life: number; c:
 export default function ArcadeEgg({ onExit }: { onExit: () => void }) {
 	const canvasRef = useRef<HTMLCanvasElement>(null);
 	const exitRef = useRef(onExit);
-	exitRef.current = onExit;
+	useEffect(() => {
+		exitRef.current = onExit;
+	}, [onExit]);
 
 	useEffect(() => {
 		const canvas = canvasRef.current;
